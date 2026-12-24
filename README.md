@@ -10,6 +10,8 @@
 | [夜晚 · Night](palettes/night/2026-12-22.md) | 深色大底；分散亮点 vs. 集中亮面 | 《星月夜》／《夜游者》 |
 | [俏皮](palettes/playful/2026-12-23.md) | 大色块、单点高光 | 《Abaporu》 |
 | [险境](palettes/peril/2026-12-23.md) | 低饱和青灰、冷底暖焦点 | 《墨西哥湾流》 |
+| [巍峨](palettes/monumental/2026-12-24.md) | 低饱和土色、浅带分层 | 《溪山行旅图》 |
+| [华饰](palettes/ornament/2026-12-24.md) | 点状高光、窄边框强调 | 《扮作拉达的宫廷女子》 |
 <!-- palette-index:end -->
 
 ## 归档格式
