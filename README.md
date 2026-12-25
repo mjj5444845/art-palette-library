@@ -12,6 +12,8 @@
 | [险境](palettes/peril/2026-12-23.md) | 低饱和青灰、冷底暖焦点 | 《墨西哥湾流》 |
 | [巍峨](palettes/monumental/2026-12-24.md) | 低饱和土色、浅带分层 | 《溪山行旅图》 |
 | [华饰](palettes/ornament/2026-12-24.md) | 点状高光、窄边框强调 | 《扮作拉达的宫廷女子》 |
+| [疏离](palettes/detachment/2026-12-25.md) | 低饱和底色、单侧窄亮色 | 《剪发自画像》 |
+| [脉动](palettes/pulse/2026-12-25.md) | 断续色环、冷暖明度递进 | 《日食》 |
 <!-- palette-index:end -->
 
 ## 归档格式
