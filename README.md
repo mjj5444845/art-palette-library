@@ -16,6 +16,8 @@
 | [脉动](palettes/pulse/2026-12-25.md) | 断续色环、冷暖明度递进 | 《日食》 |
 | [敞亮](palettes/airy/2026-12-26.md) | 鲜色框景、内外反差 | 《敞开的窗，科利尤尔》 |
 | [劳作](palettes/workmanship/2026-12-26.md) | 暖灰同调、冷灰调节 | 《剪羊毛》 |
+| [交缠](palettes/entanglement/2026-12-27.md) | 同色穿插、竖向色带 | 《丛林》 |
+| [金笺](palettes/gilded-margin/2026-12-27.md) | 浅底留边、深色细框 | 《巴赫拉姆·古尔星期三在绿松石宫》 |
 <!-- palette-index:end -->
 
 ## 归档格式
