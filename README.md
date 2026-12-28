@@ -18,6 +18,8 @@
 | [劳作](palettes/workmanship/2026-12-26.md) | 暖灰同调、冷灰调节 | 《剪羊毛》 |
 | [交缠](palettes/entanglement/2026-12-27.md) | 同色穿插、竖向色带 | 《丛林》 |
 | [金笺](palettes/gilded-margin/2026-12-27.md) | 浅底留边、深色细框 | 《巴赫拉姆·古尔星期三在绿松石宫》 |
+| [逼迫](palettes/urgent/2026-12-28.md) | 暗部连片、暖色明度分级 | 《森林大火》 |
+| [悬浮](palettes/suspension/2026-12-28.md) | 间隙明度渐变、重复浅色块 | 《云层之上的天空 IV》 |
 <!-- palette-index:end -->
 
 ## 归档格式
