@@ -20,6 +20,8 @@
 | [金笺](palettes/gilded-margin/2026-12-27.md) | 浅底留边、深色细框 | 《巴赫拉姆·古尔星期三在绿松石宫》 |
 | [逼迫](palettes/urgent/2026-12-28.md) | 暗部连片、暖色明度分级 | 《森林大火》 |
 | [悬浮](palettes/suspension/2026-12-28.md) | 间隙明度渐变、重复浅色块 | 《云层之上的天空 IV》 |
+| [疏密](palettes/density/2026-12-29.md) | 黑白线网、密度分区 | 《Anwerlarr anganenty（Big yam Dreaming）》 |
+| [专注](palettes/absorption/2026-12-29.md) | 中性墙面、蓝黄集中 | 《倒牛奶的女佣》 |
 <!-- palette-index:end -->
 
 ## 归档格式
