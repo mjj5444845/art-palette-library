@@ -22,6 +22,8 @@
 | [悬浮](palettes/suspension/2026-12-28.md) | 间隙明度渐变、重复浅色块 | 《云层之上的天空 IV》 |
 | [疏密](palettes/density/2026-12-29.md) | 黑白线网、密度分区 | 《Anwerlarr anganenty（Big yam Dreaming）》 |
 | [专注](palettes/absorption/2026-12-29.md) | 中性墙面、蓝黄集中 | 《倒牛奶的女佣》 |
+| [显光](palettes/apparition/2026-12-30.md) | 窄光柱、同色溢光 | 《天使报喜》 |
+| [不安](palettes/disquiet/2026-12-30.md) | 非对称亮色、灰底隔离 | 《Le Rodeur: The Lock》 |
 <!-- palette-index:end -->
 
 ## 归档格式
