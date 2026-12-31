@@ -24,6 +24,8 @@
 | [专注](palettes/absorption/2026-12-29.md) | 中性墙面、蓝黄集中 | 《倒牛奶的女佣》 |
 | [显光](palettes/apparition/2026-12-30.md) | 窄光柱、同色溢光 | 《天使报喜》 |
 | [不安](palettes/disquiet/2026-12-30.md) | 非对称亮色、灰底隔离 | 《Le Rodeur: The Lock》 |
+| [撞色](palettes/color-collision/2026-12-31.md) | 冷底亮边、分组撞色 | 《Untitled Palms and Succulents in 3 Containers》 |
+| [纵深](palettes/recession/2026-12-31.md) | 暗墙留空、近远亮点 | 《宫娥》 |
 <!-- palette-index:end -->
 
 ## 归档格式
