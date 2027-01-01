@@ -26,6 +26,8 @@
 | [不安](palettes/disquiet/2026-12-30.md) | 非对称亮色、灰底隔离 | 《Le Rodeur: The Lock》 |
 | [撞色](palettes/color-collision/2026-12-31.md) | 冷底亮边、分组撞色 | 《Untitled Palms and Succulents in 3 Containers》 |
 | [纵深](palettes/recession/2026-12-31.md) | 暗墙留空、近远亮点 | 《宫娥》 |
+| [切分](palettes/syncopation/2027-01-01.md) | 错位亮块、细色带穿插 | 《Dancing Mutants》 |
+| [眩晕](palettes/vertigo/2027-01-01.md) | 相邻波状色带、暖桥斜切 | 《呐喊》 |
 <!-- palette-index:end -->
 
 ## 归档格式
