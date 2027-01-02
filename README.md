@@ -28,6 +28,8 @@
 | [纵深](palettes/recession/2026-12-31.md) | 暗墙留空、近远亮点 | 《宫娥》 |
 | [切分](palettes/syncopation/2027-01-01.md) | 错位亮块、细色带穿插 | 《Dancing Mutants》 |
 | [眩晕](palettes/vertigo/2027-01-01.md) | 相邻波状色带、暖桥斜切 | 《呐喊》 |
+| [金野](palettes/gold-field/2027-01-02.md) | 大面积金地、冷色簇群 | 《燕子花图屏风》 |
+| [梦境](palettes/dreamlike/2027-01-02.md) | 异色主体、跨区域回声 | 《梦》 |
 <!-- palette-index:end -->
 
 ## 归档格式
